@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe7">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="SIMPL Sarajevo. Tapaciranje, popravke i izrada namještaja po mjeri. Pogledajte radove i pripremite upit za ponudu.">
+  <title>SIMPL Sarajevo | Tapaciranje i namještaj po mjeri</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Preskoči na sadržaj</a>
+  <header class="masthead">
+    <div class="wrap head-inner">
+      <a href="#pocetak" class="logo" aria-label="SIMPL, početna">simpl<span>.</span></a>
+      <nav id="site-nav" aria-label="Glavna navigacija"><a href="#usluge">Usluge</a><a href="#radovi">Radovi</a><a href="#kontakt">Kontakt</a></nav>
+      <button class="button primary head-cta" data-open-quote>Zatraži ponudu</button>
+      <button class="menu icon-button" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Otvori meni"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="pocetak">
+      <div class="hero-copy">
+        <p class="kicker">TAPETARSKA RADIONICA · SARAJEVO</p>
+        <h1>Stari komad.<br>Novi izgled<span>.</span></h1>
+        <p class="intro">Presvlačimo garniture, fotelje i stolice. Izrađujemo i novi tapacirani namještaj prema vašim mjerama.</p>
+        <div class="actions"><button class="button primary" data-open-quote>Zatraži ponudu</button><a class="button line-button" href="#radovi">Pogledaj radove</a></div>
+      </div>
+      <figure class="hero-photo"><img src="assets/ugao.webp" alt="Svijetla ugaona garnitura koju je SIMPL objavio u svojoj ponudi namještaja po mjeri" width="1000" height="750" fetchpriority="high"><figcaption><span>Iz SIMPL portfolija</span><span>Ugaona garnitura</span></figcaption></figure>
+    </section>
+    <div class="quick-band"><div class="wrap quick-inner"><a href="#usluge">Tapaciranje i popravke</a><a href="#radovi">Namještaj po mjeri</a><a href="#kontakt">Alipašina bb, Zetra</a><a href="tel:+38762101354">062 101 354</a></div></div>
+
+    <section class="wrap section" id="usluge">
+      <div class="section-header"><h2>Šta radimo</h2><p>Odaberite uslugu. U upitu možete opisati više komada odjednom.</p></div>
+      <div class="services">
+        <article><h3>Tapaciranje</h3><p>Presvlačenje garnitura, fotelja, stolica i klupa. Tkaninu i boju birate uz uzorke iz radionice.</p><button class="link-button" data-service="Tapaciranje">Upit za tapaciranje</button></article>
+        <article><h3>Popravke i prepravke</h3><p>Zamjena spužve i nogica te prepravke prema stanju komada. Pošaljite sliku mjesta koje želite popraviti.</p><button class="link-button" data-service="Popravka">Upit za popravku</button></article>
+        <article><h3>Izrada po mjeri</h3><p>Tapacirani kreveti, trosjedi i ugaone garniture. Za prvi razgovor dovoljne su okvirne mjere i primjer koji vam se sviđa.</p><button class="link-button" data-service="Novi namještaj">Upit za izradu</button></article>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="radovi"><div class="wrap">
+      <div class="section-header"><h2>Radovi iz radionice</h2><p>Otvorite fotografiju za veći prikaz ili dodajte rad kao referencu u svoj upit.</p></div>
+      <div class="filters" role="group" aria-label="Filtriraj radove"><button data-filter="sve" aria-pressed="true">Svi radovi</button><button data-filter="garniture" aria-pressed="false">Garniture</button><button data-filter="kreveti" aria-pressed="false">Kreveti</button><button data-filter="fotelje" aria-pressed="false">Fotelje</button></div>
+      <div class="work-grid" id="gallery">
+        <article class="work-card" data-category="garniture">
+          <button class="work-photo" data-lightbox="ugao" aria-label="Uvećaj: Svijetla ugaona garnitura"><img src="assets/ugao.webp" width="1000" height="750" alt="Svijetla ugaona garnitura iz SIMPL portfolija" loading="lazy"></button>
+          <div class="work-label"><h3>Svijetla ugaona garnitura</h3><button data-service="Novi namještaj" data-reference="ugao" aria-label="Dodaj u upit: Svijetla ugaona garnitura">+</button></div>
+        </article>
+        <article class="work-card" data-category="garniture">
+          <button class="work-photo" data-lightbox="trosjed" aria-label="Uvećaj: Zaobljeni trosjed"><img src="assets/trosjed.webp" width="1000" height="750" alt="Zaobljeni trosjed iz SIMPL portfolija" loading="lazy"></button>
+          <div class="work-label"><h3>Zaobljeni trosjed</h3><button data-service="Novi namještaj" data-reference="trosjed" aria-label="Dodaj u upit: Zaobljeni trosjed">+</button></div>
+        </article>
+        <article class="work-card" data-category="kreveti">
+          <button class="work-photo" data-lightbox="krevet" aria-label="Uvećaj: Bračni krevet s tapaciranim uzglavljem"><img src="assets/krevet.webp" width="1000" height="750" alt="Bračni krevet s tapaciranim uzglavljem iz SIMPL portfolija" loading="lazy"></button>
+          <div class="work-label"><h3>Bračni krevet s tapaciranim uzglavljem</h3><button data-service="Novi namještaj" data-reference="krevet" aria-label="Dodaj u upit: Bračni krevet s tapaciranim uzglavljem">+</button></div>
+        </article>
+        <article class="work-card" data-category="fotelje">
+          <button class="work-photo" data-lightbox="fotelje" aria-label="Uvećaj: Žute tapacirane fotelje"><img src="assets/fotelje.webp" width="1000" height="750" alt="Žute tapacirane fotelje iz SIMPL portfolija" loading="lazy"></button>
+          <div class="work-label"><h3>Žute tapacirane fotelje</h3><button data-service="Novi namještaj" data-reference="fotelje" aria-label="Dodaj u upit: Žute tapacirane fotelje">+</button></div>
+        </article>
+        <article class="work-card" data-category="garniture">
+          <button class="work-photo" data-lightbox="garnitura" aria-label="Uvećaj: Set u toploj ružičastoj tkanini"><img src="assets/garnitura.webp" width="1000" height="750" alt="Set u toploj ružičastoj tkanini iz SIMPL portfolija" loading="lazy"></button>
+          <div class="work-label"><h3>Set u toploj ružičastoj tkanini</h3><button data-service="Novi namještaj" data-reference="garnitura" aria-label="Dodaj u upit: Set u toploj ružičastoj tkanini">+</button></div>
+        </article>
+        <article class="work-card" data-category="kreveti">
+          <button class="work-photo" data-lightbox="krevet-zeleni" aria-label="Uvećaj: Zeleni tapacirani krevet"><img src="assets/krevet-zeleni.webp" width="1000" height="750" alt="Zeleni tapacirani krevet iz SIMPL portfolija" loading="lazy"></button>
+          <div class="work-label"><h3>Zeleni tapacirani krevet</h3><button data-service="Novi namještaj" data-reference="krevet-zeleni" aria-label="Dodaj u upit: Zeleni tapacirani krevet">+</button></div>
+        </article>
+      </div>
+      <p class="source"><a href="https://olx.ba/servisi-i-usluge/tapacirani-namjestaj-po-mjeri-bracni-krevet-trosjed-ugao-ugaona-35280970" target="_blank" rel="noopener noreferrer">Više radova u SIMPL oglasu na OLX-u</a></p>
+    </div></section>
+
+    <section class="wrap section repair" id="obnova">
+      <div><p class="kicker">PRESVLAČENJE</p><h2>Prije i poslije</h2><p>Pogledajte originalne fotografije obnove iz SIMPL oglasa. Ako niste sigurni isplati li se obnova vašeg komada, pripremite fotografiju cijelog komada i detalja koji treba popraviti.</p><button class="button primary" data-service="Tapaciranje">Pripremi upit za obnovu</button></div>
+      <div class="repair-pictures"><button class="work-photo" data-lightbox="obnova" aria-label="Uvećaj fotografije obnove garniture"><img src="assets/obnova.webp" width="800" height="600" alt="SIMPL kolaž presvučene garniture s izvornom fotografijom prije obnove" loading="lazy"></button><button class="work-photo" data-lightbox="obnova-fotelje" aria-label="Uvećaj fotografije obnove fotelje"><img src="assets/obnova-fotelje.webp" width="800" height="800" alt="SIMPL kolaž plave presvučene fotelje i njenog izgleda prije obnove" loading="lazy"></button></div>
+    </section>
+
+    <section class="how section" id="proces"><div class="wrap how-grid">
+      <div><h2>Kako do ponude</h2><p>Za prvu procjenu trebaju nam komad, željeni zahvat i nekoliko fotografija.</p><button class="button light" data-open-quote>Započni upit</button></div>
+      <ol><li><h3>Opišite šta želite</h3><p>Unesite broj komada, okvirne mjere i promjenu koju želite. Možete krenuti i ako mjere još ne znate.</p></li><li><h3>Pripremite fotografije</h3><p>Fotografišite cijeli komad i detalj oštećenja. Ako trebate prevoz, navedite naselje, sprat i postoji li lift.</p></li><li><h3>Potvrdite ponudu s radionicom</h3><p>SIMPL nakon pregleda dogovara materijal, cijenu, rok i prevoz.</p></li></ol>
+    </div></section>
+
+    <section class="wrap section faq" id="pitanja"><div><h2>Česta pitanja</h2></div><div>
+      <details><summary>Koliko košta tapaciranje?</summary><p>Cijena zavisi od broja i stanja komada, potrebnih popravki i materijala. Za procjenu pripremite fotografije i kratak opis zahvata.</p></details>
+      <details><summary>Mogu li birati tkaninu i boju?</summary><p>Da. SIMPL u oglasu navodi mebl štof, pliš, eko kožu, kožu te pamučne i vunene materijale. U upit upišite želju, a konkretan uzorak i dostupnost provjerite s radionicom.</p></details>
+      <details><summary>Može li SIMPL preuzeti namještaj?</summary><p>Prevoz se posebno dogovara. Na cijenu utiču lokacija, sprat, lift i broj komada. Možete organizovati i svoj prevoz.</p></details>
+      <details><summary>Koliko traje izrada i kada mogu doći?</summary><p>Rok se potvrđuje uz ponudu. Radionica je na Alipašinoj bb kod Zetre. Prije dolaska nazovite da dogovorite termin i potvrdite prilaz.</p></details>
+      <details><summary>Mogu li platiti preko računa?</summary><p>U javnom oglasu SIMPL navodi mogućnost žiralnog plaćanja. Podatke za uplatu i uslove potvrdite direktno s radionicom.</p></details>
+    </div></section>
+
+    <section class="contact section" id="kontakt"><div class="wrap contact-grid">
+      <div><p class="kicker">SIMPL SARAJEVO</p><h2>Kontakt i dolazak</h2><address>Alipašina bb, Zetra<br>Sarajevo, Centar</address><p>Dolazak uz prethodni telefonski dogovor.</p><div class="actions"><a class="button primary" href="tel:+38762101354">Pozovi 062 101 354</a><a class="button line-button" href="https://g.co/kgs/L6fWrA" target="_blank" rel="noopener noreferrer">Google Maps</a></div></div>
+      <div class="contact-hours"><h3>Vrijeme za pozive i poruke</h3><dl><div><dt>Ponedjeljak – petak</dt><dd>08:00 – 19:00</dd></div><div><dt>Subota</dt><dd>10:00 – 16:00</dd></div></dl><p>Viber i WhatsApp za tekst i fotografije. Radionica prema oglasu prima posjete radnim danima od 09:00 do 16:00, uz najavu.</p><a class="link-button" href="https://olx.ba/servisi-i-usluge/tapetar-tapaciranje-presvlacenje-namjestaja-stolica-27414817" target="_blank" rel="noopener noreferrer">Aktuelne informacije u SIMPL oglasu</a></div>
+    </div></section>
+  </main>
+  <footer class="wrap footer"><a href="#pocetak" class="logo" aria-label="SIMPL, početna">simpl<span>.</span></a><p>Privatni prijedlog stranice · Taktmera</p><a href="#pitanja">Česta pitanja</a></footer>
+  <div class="mobile-cta"><a href="tel:+38762101354">Pozovi</a><button class="button primary" data-open-quote>Zatraži ponudu</button></div>
+  <dialog class="quote-dialog" id="quote-dialog" aria-labelledby="quote-title"><div class="quote-layout"><aside class="quote-aside"><a class="logo" href="#pocetak" tabindex="-1">simpl<span>.</span></a><div><h2>Upit za ponudu</h2><p>Dodajte komade, mjere i podatke za prevoz. Pregled poruke čeka vas na kraju.</p></div></aside><div class="quote-main"><button class="icon-button close-dialog" id="close-quote" aria-label="Zatvori upit">×</button><div class="quote-progress" aria-label="Napredak upita"><span class="progress-part active"></span><span class="progress-part"></span><span class="progress-part"></span><span class="progress-part"></span></div><p class="eyebrow" id="step-label">KORAK 1 OD 4</p><h2 id="quote-title">Šta želite promijeniti?</h2><p class="quote-subtitle" id="step-description">Odaberite zahvat i dodajte komade za svoj upit.</p><div class="reference-banner" id="reference-banner" hidden><div><small>ODABRANI RAD</small><strong id="reference-name"></strong></div><button class="icon-button" id="remove-reference" aria-label="Ukloni odabrani rad">×</button></div><form id="quote-form" novalidate><div id="step-content"></div><p class="form-error" id="form-error" role="alert" hidden></p><div class="quote-navigation"><button type="button" class="button outline" id="previous-step" hidden>Nazad</button><button type="submit" class="button dark" id="next-step">Nastavi</button></div><p id="quote-status" role="status"></p></form></div></div></dialog>
+  <dialog class="lightbox" id="lightbox-dialog" aria-labelledby="lightbox-title"><button class="icon-button close-dialog" id="close-lightbox" aria-label="Zatvori fotografiju">×</button><img id="lightbox-image" alt=""><div class="lightbox-footer"><h2 id="lightbox-title"></h2><button class="button primary" id="lightbox-quote">Dodaj u upit</button></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
